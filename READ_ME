@@ -2,6 +2,8 @@
 Executive Summary
 This repository contains the computational framework developed to identify frustrated structural hotspots within the human cancer surfaceome and engineer novel, highly specific therapeutic targets. The pipeline automates the in silico selection of synthetic epitope tags insertions into these dynamic regions, utilizing AlphaFold2 (AF2) and ColabFold to rigorously evaluate the stereochemical compatibility, local distance difference tests (pLDDT), and global fold stability of the resulting protein chimeras. High-confidence candidate models validated by this workflow are subsequently advanced to high-throughput synthetic phage display screening to isolate targeted immunotherapies (ex. BiTEs and ADCs). 
 
+Several of the Python scripts have a single or a few functions which are difficult to create in an automated heuristic, but are very useful as manual assessment tools when evaluating and selecting the best hotspot candidates. Two examples are find_cysteines.py, and analyze_sequence.py. find_cysteines.py quickly determines all disulfide bond pairs in a .pdb structure and lists them as numbered amino acid pairings. analyze_sequence.py analyzes .fasta native DNA sequence files, translates that sequence to protein and then highlights all rare DNA codons, cysteine residues (to match with the output from find_cysteines.py), and N-glycosylation motifs.  This data complements other more predictive, automated program outputs to allow for manual parsing of hotspot quality assessment.  
+
 2. Computational Pipeline Modules & Functional Overview  
 	Phase 1: Thermodynamic and Structural Profiling to locate hotspots for tag-swaps.
 	Phase 2: Predictive Structural Validation of the tag-swaps.
