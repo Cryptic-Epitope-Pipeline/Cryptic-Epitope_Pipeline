@@ -1,0 +1,182 @@
+
+    <html>
+    <head>
+        <title>Target Biology Summary</title>
+        <style>
+            body { font-family: Arial, sans-serif; margin: 40px; background-color: #f4f6f9; color: #333; }
+            h1 { color: #1e3a8a; border-bottom: 3px solid #1e3a8a; padding-bottom: 10px; margin-bottom: 20px; }
+            
+            .script-info { background-color: #2b2b2b; color: #4ade80; padding: 15px; border-radius: 6px; font-family: monospace; font-size: 14px; margin-bottom: 25px; border-left: 5px solid #1e3a8a; }
+            
+            table { border-collapse: collapse; width: 100%; background-color: white; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+            th, td { border: 1px solid #e2e8f0; text-align: left; padding: 15px; vertical-align: top; }
+            th { background-color: #1e3a8a; color: white; }
+            
+            .gene-col { font-weight: bold; color: #d93025; font-size: 16px; }
+            .highlight-state { background-color: #e0f2fe; color: #1d4ed8; font-weight: bold; padding: 4px 8px; border-radius: 4px; display: inline-block; text-align: center; border: 1px solid #bfdbfe; }
+            .monomer-state { background-color: #f1f5f9; color: #475569; font-weight: bold; padding: 4px 8px; border-radius: 4px; display: inline-block; border: 1px solid #cbd5e1; }
+        </style>
+    </head>
+    <body>
+        <h1>🔬 Target Biology & Oligomeric State Summary</h1>
+        
+        <div class="script-info">
+            <b>[System]</b> Execution Script: find_gene_summaries.py<br>
+            <b>[Input]</b> Source Directory: /Users/sarnovsr/Desktop/Protein_Project/gene_summaries
+        </div>
+        
+        <p>This report summarizes the baseline biological function, oligomeric architecture, and known interaction networks of your current targets, retrieved dynamically from the UniProtKB database.</p>
+        
+        <table>
+            <tr>
+                <th style="width: 8%;">Gene</th>
+                <th style="width: 12%;">Predicted State</th>
+                <th style="width: 30%;">Primary Function</th>
+                <th style="width: 30%;">Subunit Details</th>
+                <th style="width: 20%;">Key Interacting Proteins</th>
+            </tr>
+    
+            <tr>
+                <td class="gene-col">RET</td>
+                <td><span class='monomer-state'>Unspecified (Likely Monomer)</span></td>
+                <td style="font-size: 13px;">Isoform 1 in complex with GFRAL induces higher activation of MAPK-signaling pathway than isoform 2 in complex with GFRAL</td>
+                <td style="font-size: 13px; color: #555;"><i>Phosphorylated form interacts with the PBT domain of DOK2, DOK4 and DOK5 (By similarity). The phosphorylated form interacts with PLCG1 and GRB7 (By similarity). Interacts (not phosphorylated) with PTK2/FAK1 (via FERM domain) (PubMed:21454698). Extracellular cell-membrane anchored RET cadherin fragments form complex in neurons with reduced trophic status, preferentially at the contact sites between somas (PubMed:21357690). Interacts with AIP in the pituitary gland; this interaction prevents the formation of the AIP-survivin complex (PubMed:19366855). Interacts (inactive) with CBLC and CD2AP; dissociates upon activation by GDNF which increases CBLC:CD2AP interaction (PubMed:18753381)</i></td>
+                <td style="font-size: 13px;">ALK, FGFR4, NOTCH2NLA, STAT3, TLN1, Sh2b1</td>
+            </tr>
+        
+            <tr>
+                <td class="gene-col">NFAM1</td>
+                <td><span class='monomer-state'>Unspecified (Likely Monomer)</span></td>
+                <td style="font-size: 13px;">May function in immune system as a receptor which activates via the calcineurin/NFAT-signaling pathway the downstream cytokine gene promoters. Activates the transcription of IL-13 and TNF promoters. May be involved in the regulation of B-cell, but not T-cell, development. Overexpression activates downstream effectors without ligand binding or antibody cross-linking</td>
+                <td style="font-size: 13px; color: #555;"><i>No direct interaction with the B-cell antigen receptor (BCR). Interacts with SYK; probably involved in BCR signaling. Interacts with ZAP70 (By similarity)</i></td>
+                <td style="font-size: 13px;">BCL11A, HSPA14, MAL2, TCF4</td>
+            </tr>
+        
+            <tr>
+                <td class="gene-col">SLC7A1</td>
+                <td><span class='monomer-state'>Unspecified (Likely Monomer)</span></td>
+                <td style="font-size: 13px;">High-affinity, low capacity permease involved in the transport of the cationic amino acids (arginine, lysine and ornithine) in non-hepatic tissues</td>
+                <td style="font-size: 13px; color: #555;"><i>Interacts with TM4SF5; the interaction is negatively regulated by arginine (PubMed:30956113). Forms tissue-specific complexes with ASL, ASS1 and nitric oxide synthase NOS1 or NOS3; the complex regulates cell-autonomous L-arginine synthesis and citrulline recycling while channeling extracellular L-arginine to nitric oxide synthesis pathway (By similarity)</i></td>
+                <td style="font-size: 13px;">ADGRB3, APOA2, AQP6, ATP6V0C, C8A, CBLIF, CCL4, CCL4L2, CD40, CD79A, CDIPT, CERS4, CMTM2, COMT, CREB3L1, EMC6, FAM241B, FATE1, GALNT15, GET1, GLB1, GPR152, HERPUD2, LEPROT, LEPROTL1, MFF, MGST3, MS4A13, ORMDL3, PDCD1LG2, PNLIPRP1, PTPN9, RNF144A, SACM1L, SCN3B, SEC23A, SLC10A6, SLC18A2, SLC30A2, SLC39A2, SLC39A9, SLC52A1, SMCO4, ST6GAL2, STIM1, TMBIM6, TMEM14A, TMEM19, TMEM237, TSPO2, TUSC5, YIPF4</td>
+            </tr>
+        
+            <tr>
+                <td class="gene-col">CD2</td>
+                <td><span class='monomer-state'>Unspecified (Likely Monomer)</span></td>
+                <td style="font-size: 13px;">CD2 interacts with lymphocyte function-associated antigen CD58 (LFA-3) and CD48/BCM1 to mediate adhesion between T-cells and other cell types. CD2 is implicated in the triggering of T-cells, the cytoplasmic domain is implicated in the signaling function</td>
+                <td style="font-size: 13px; color: #555;"><i>Interacts with CD48 (By similarity). Interacts with CD58 (LFA-3) (PubMed:10380930). Interacts with CD2AP (By similarity). Interacts with PSTPIP1 (PubMed:9857189). Interacts with FCGR3A; this interaction modulates NK cell activation and cytotoxicity</i></td>
+                <td style="font-size: 13px;">CD2AP, CD2BP2, CD58, SH3KBP1</td>
+            </tr>
+        
+            <tr>
+                <td class="gene-col">GABRA1</td>
+                <td><span class='monomer-state'>Unspecified (Likely Monomer)</span></td>
+                <td style="font-size: 13px;">Alpha subunit of the heteropentameric ligand-gated chloride channel gated by Gamma-aminobutyric acid (GABA), a major inhibitory neurotransmitter in the brain (PubMed:23909897, PubMed:25489750, PubMed:29950725, PubMed:30602789). GABA-gated chloride channels, also named GABA(A) receptors (GABAAR), consist of five subunits arranged around a central pore and contain GABA active binding site(s) loca...</td>
+                <td style="font-size: 13px; color: #555;"><i>Heteropentamer, formed by a combination of alpha (GABRA1-6), beta (GABRB1-3), gamma (GABRG1-3), delta (GABRD), epsilon (GABRE), rho (GABRR1-3), pi (GABRP) and theta (GABRQ) subunits, each subunit exhibiting distinct physiological and pharmacological properties (PubMed:29950725, PubMed:30266951, PubMed:30602789). Interacts with UBQLN1 (By similarity). Interacts with TRAK1 (By similarity). Interacts with KIF21B (By similarity). Identified in a complex of 720 kDa composed of LHFPL4, NLGN2, GABRA1, GABRB2, GABRG2 and GABRB3 (By similarity). Interacts with LHFPL4 (PubMed:28978485, PubMed:29742426). Interacts with NLGN2 (By similarity). Interacts with SHISA7; interaction leads regulation of GABAAR trafficking, channel deactivation kinetics and pharmacology (By similarity)</i></td>
+                <td style="font-size: 13px;">None heavily curated.</td>
+            </tr>
+        
+            <tr>
+                <td class="gene-col">TARM1</td>
+                <td><span class='monomer-state'>Unspecified (Likely Monomer)</span></td>
+                <td style="font-size: 13px;">May act as receptor (By similarity). Negatively regulates TCR-mediated CD4(+) T cell proliferation and activation, possibly by binding an unknown ligand on the T cell surface (PubMed:26311901). Enhances Toll-like receptor-mediated production of pro-inflammatory cytokines by macrophages and neutrophils (By similarity)</td>
+                <td style="font-size: 13px; color: #555;"><i>Interacts with Fc receptor gamma chain FCER1G</i></td>
+                <td style="font-size: 13px;">None heavily curated.</td>
+            </tr>
+        
+            <tr>
+                <td class="gene-col">NCR1</td>
+                <td><span class='monomer-state'>Unspecified (Likely Monomer)</span></td>
+                <td style="font-size: 13px;">Cytotoxicity-activating receptor that may contribute to the increased efficiency of activated natural killer (NK) cells to mediate tumor cell lysis</td>
+                <td style="font-size: 13px; color: #555;"><i>Interacts with CD247 and FCER1G</i></td>
+                <td style="font-size: 13px;">CFP, VIM, ADAM33, TMEM229B, TMEM50B</td>
+            </tr>
+        
+            <tr>
+                <td class="gene-col">SELE</td>
+                <td><span class='monomer-state'>Unspecified (Likely Monomer)</span></td>
+                <td style="font-size: 13px;">Cell-surface glycoprotein having a role in immunoadhesion. Mediates in the adhesion of blood neutrophils in cytokine-activated endothelium through interaction with SELPLG/PSGL1. May have a role in capillary morphogenesis</td>
+                <td style="font-size: 13px; color: #555;"><i>Interacts with SELPLG/PSGL1 and PODXL2 through the sialyl Lewis X epitope. SELPLG sulfation appears not to be required for this interaction</i></td>
+                <td style="font-size: 13px;">ATXN3, CD44, SPRED1, WFS1</td>
+            </tr>
+        
+            <tr>
+                <td class="gene-col">SYPL1</td>
+                <td><span class='monomer-state'>Unspecified (Likely Monomer)</span></td>
+                <td style="font-size: 13px;">No functional description available.</td>
+                <td style="font-size: 13px; color: #555;"><i>Oligomeric state unknown.</i></td>
+                <td style="font-size: 13px;">ALG3, ARFGAP3, CIB3, PBX3, PPIF, RBFA, SDCBP, TARS2, TEX44</td>
+            </tr>
+        
+            <tr>
+                <td class="gene-col">PTH2R</td>
+                <td><span class='monomer-state'>Unspecified (Likely Monomer)</span></td>
+                <td style="font-size: 13px;">This is a specific receptor for parathyroid hormone. The activity of this receptor is mediated by G proteins which activate adenylyl cyclase. PTH2R may be responsible for PTH effects in a number of physiological systems. It may play a significant role in pancreatic function. PTH2R presence in neurons indicates that it may function as a neurotransmitter receptor (By similarity)</td>
+                <td style="font-size: 13px; color: #555;"><i>Binds to TIPF39/TIP39</i></td>
+                <td style="font-size: 13px;">APBA2, DLG1, DLG2, DLG3, DLG4, DYNLT1, FRMPD2, GRID2IP, GRIP1, GRIP2, HMG20A, IL16, LNX1, LNX2, MAGI1, MAGI2, MPDZ, NHERF4, PATJ, PDZK1, SCRIB, TJP1, WHRN</td>
+            </tr>
+        
+            <tr>
+                <td class="gene-col">TAS2R1</td>
+                <td><span class='monomer-state'>Unspecified (Likely Monomer)</span></td>
+                <td style="font-size: 13px;">Receptor that may play a role in the perception of bitterness and is gustducin-linked. May play a role in sensing the chemical composition of the gastrointestinal content. The activity of this receptor may stimulate alpha gustducin, mediate PLC-beta-2 activation and lead to the gating of TRPM5</td>
+                <td style="font-size: 13px; color: #555;"><i>Oligomeric state unknown.</i></td>
+                <td style="font-size: 13px;">None heavily curated.</td>
+            </tr>
+        
+            <tr>
+                <td class="gene-col">NALCN</td>
+                <td><span class='monomer-state'>Unspecified (Likely Monomer)</span></td>
+                <td style="font-size: 13px;">Voltage-sensing, pore-forming subunit of the NALCN channelosome complex, which regulates the resting membrane potential by depolarizing sodium leak currents (PubMed:17448995, PubMed:32494638, PubMed:33203861, PubMed:35387979, PubMed:34929720). The NALCN channelosome complex is a voltage-gated ion channel responsible for the resting Na(+) permeability that controls neuronal excitability (PubMed:...</td>
+                <td style="font-size: 13px; color: #555;"><i>Component of the NALCN channelosome complex, composed of NALCN, NALF1, CALM1, UNC79 and UNC80; the auxiliary subunits NALF1, UNC79, and UNC80 are indispensable for channel function (PubMed:32494638, PubMed:32698188, PubMed:33203861, PubMed:35387979, PubMed:34929720). Within the channelosome complex, interacts (via the extracellular side) with NALF1 and interacts (via the cytoplasmic side) with UNC80 (via N-terminus) and CALM1; UNC80 bridges NALCN to UNC79; the interaction with UNC80 is required for NALCN activation/inhibition by GPCRs in neurons (PubMed:35387979, PubMed:34929720). Interacts with CHRM3 (By similarity)</i></td>
+                <td style="font-size: 13px;">CHRM3, MEOX2</td>
+            </tr>
+        
+            <tr>
+                <td class="gene-col">CLEC7A</td>
+                <td><span class='monomer-state'>Unspecified (Likely Monomer)</span></td>
+                <td style="font-size: 13px;">Lectin that functions as a pattern recognizing receptor (PRR) specific for beta-1,3-linked and beta-1,6-linked glucans, which constitute cell wall constituents from pathogenic bacteria and fungi (PubMed:11567029, PubMed:12423684). Necessary for the TLR2-mediated inflammatory response and activation of NF-kappa-B: upon beta-glucan binding, recruits SYK via its ITAM motif and promotes a signaling...</td>
+                <td style="font-size: 13px; color: #555;"><i>Interacts with RANBP9</i></td>
+                <td style="font-size: 13px;">ADAM33, BNIP3, BNIP3L, FAM3A, IL1RL1, JAGN1, KTN1, NINJ2, OCLN, PTTG1IP, SMIM3, SYK, SYNE4, TMEM79, TMPRSS4, ARL13B, ASGR2, CD53, CD74, CLEC7A, CTXN3, CXCL9, FCGR1A, FNDC9, GJB1, IFNGR2, KLRC1, MTIF3, NEMP1, NRAC, NSG2, OLFM4, OPRM1, SAR1A, SEC22A, SGCB, SPINT1, SUSD3, TEX29, TLCD4, TMPRSS2, UPK2, VSIR, ZFPL1</td>
+            </tr>
+        
+            <tr>
+                <td class="gene-col">BTNL9</td>
+                <td><span class='monomer-state'>Unspecified (Likely Monomer)</span></td>
+                <td style="font-size: 13px;">No functional description available.</td>
+                <td style="font-size: 13px; color: #555;"><i>Oligomeric state unknown.</i></td>
+                <td style="font-size: 13px;">ADAM33, ADIPOQ, CXCL9, CYB5B, EDDM3A, GIMAP5, JAGN1, MFSD5, NINJ2, PLPP6, RPRM, SLC38A7, SMIM3, SYS1, TNF, UPK2</td>
+            </tr>
+        
+            <tr>
+                <td class="gene-col">ZP1</td>
+                <td><span class='highlight-state'>Homodimer</span></td>
+                <td style="font-size: 13px;">Component of the zona pellucida, an extracellular matrix surrounding oocytes which mediates sperm binding, induction of the acrosome reaction and prevents post-fertilization polyspermy. The zona pellucida is composed of 3 to 4 glycoproteins, ZP1, ZP2, ZP3, and ZP4. ZP1 ensures the structural integrity of the zona pellucida</td>
+                <td style="font-size: 13px; color: #555;"><i>Polymers of ZP2 and ZP3 organized into long filaments cross-linked by ZP1 homodimers (By similarity). Interacts with ZP3 (PubMed:28886344)</i></td>
+                <td style="font-size: 13px;">None heavily curated.</td>
+            </tr>
+        
+            <tr>
+                <td class="gene-col">LAMP1</td>
+                <td><span class='monomer-state'>Unspecified (Likely Monomer)</span></td>
+                <td style="font-size: 13px;">(Microbial infection) Supports the FURIN-mediated cleavage of mumps virus fusion protein F by interacting with both FURIN and the unprocessed form but not the processed form of the viral protein F</td>
+                <td style="font-size: 13px; color: #555;"><i>(Microbial infection) Interacts with mumps virus protein F; this interaction promotes protein F cleavage by FURIN</i></td>
+                <td style="font-size: 13px;">RRAGB, SLC48A1, VSTM1, GPC</td>
+            </tr>
+        
+            <tr>
+                <td class="gene-col">F2R</td>
+                <td><span class='monomer-state'>Unspecified (Likely Monomer)</span></td>
+                <td style="font-size: 13px;">High affinity receptor that binds the activated thrombin, leading to calcium release from intracellular stores (PubMed:1672265, PubMed:8136362). The thrombin-activated receptor signaling pathway is mediated through PTX-insensitive G proteins, activation of phospholipase C resulting in the production of 1D-myo-inositol 1,4,5-trisphosphate (InsP3) which binds to InsP3 receptors causing calcium re...</td>
+                <td style="font-size: 13px; color: #555;"><i>Oligomeric state unknown.</i></td>
+                <td style="font-size: 13px;">CAV1, PROCR, RAMP1, RAMP2, RAMP3</td>
+            </tr>
+        
+            <tr>
+                <td class="gene-col">CD27</td>
+                <td><span class='highlight-state'>Homodimer</span></td>
+                <td style="font-size: 13px;">Costimulatory immune-checkpoint receptor expressed at the surface of T-cells, NK-cells and B-cells which binds to and is activated by its ligand CD70/CD27L expressed by B-cells (PubMed:28011863). The CD70-CD27 signaling pathway mediates antigen-specific T-cell activation and expansion which in turn provides immune surveillance of B-cells (PubMed:28011863). Mechanistically, CD70 ligation activat...</td>
+                <td style="font-size: 13px; color: #555;"><i>Homodimer (PubMed:1655907, PubMed:34419446). Interacts with SIVA1; may play a role in apoptosis through association with SIVA1 (PubMed:9177220). Interacts with TRAF2 (PubMed:38354704, PubMed:9692890). Interacts ith PTPN6 (PubMed:38354704)</i></td>
+                <td style="font-size: 13px;">ACTN2, CD70, CIB1, SIVA1, SPRED1, TRAF2, rep</td>
+            </tr>
+        </table></body></html>

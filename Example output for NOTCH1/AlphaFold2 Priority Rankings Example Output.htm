@@ -1,0 +1,209 @@
+
+    <html>
+    <head>
+        <title>AlphaFold2 Priority Rankings</title>
+        <style>
+            body { font-family: Arial, sans-serif; margin: 40px; background-color: #f4f6f9; color: #333; }
+            h1 { color: #1e3a8a; border-bottom: 3px solid #1e3a8a; padding-bottom: 10px; margin-bottom: 20px; }
+            table { border-collapse: collapse; width: 100%; margin-top: 20px; background-color: white; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+            th, td { border: 1px solid #e2e8f0; text-align: left; padding: 12px; }
+            th { background-color: #1e3a8a; color: white; }
+            
+            .script-info { background-color: #2b2b2b; color: #4ade80; padding: 12px 15px; border-radius: 4px; font-family: monospace; font-size: 13px; margin-bottom: 20px; line-height: 1.5; border-left: 5px solid #1e3a8a; }
+            .legend-box { background-color: #e8f0fe; padding: 15px; border-left: 5px solid #1a73e8; margin-bottom: 20px; font-size: 14px; line-height: 1.6; border-radius: 4px; }
+            
+            .tier-1 { background-color: #dcfce7; color: #166534; font-weight: bold; padding: 4px 8px; border-radius: 4px; } /* Green */
+            .tier-2 { background-color: #e0f2fe; color: #1e40af; font-weight: bold; padding: 4px 8px; border-radius: 4px; } /* Blue */
+            .tier-3 { background-color: #fef08a; color: #854d0e; font-weight: bold; padding: 4px 8px; border-radius: 4px; } /* Yellow */
+            .tier-4 { background-color: #fee2e2; color: #991b1b; font-weight: bold; padding: 4px 8px; border-radius: 4px; } /* Red */
+        </style>
+    </head>
+    <body>
+        <h1>🧬 AlphaFold2 Target Prioritization Dashboard</h1>
+        
+        <div class="script-info">
+            <b>[System]</b> Execution Script: af2_target_prioritizer.py<br>
+            <b>[Input]</b> Source Directory: /Users/sarnovsr/Desktop/Protein_Project/gene_summaries<br>
+            <b>[Output]</b> Report Saved To: /Users/sarnovsr/Desktop/Protein_Project
+        </div>
+        
+        <div class="legend-box">
+            <b>Ranking Criteria (Based on AF2 Performance Literature):</b><br>
+            • <span class="tier-1">Tier 1: Highest Accuracy</span> - Unmodified, Monomeric Globular Domains (Low Cys, Low Glyco, Monomeric).<br>
+            • <span class="tier-2">Tier 2: High Accuracy</span> - Canonical Disulfide-Bonded Proteins (High Cys, Low Glyco). AF2 places pairs well but complex knots need review.<br>
+            • <span class="tier-3">Tier 3: Moderate Accuracy</span> - Multimeric / Hetero-oligomeric Complexes. Interfaces predicted by AF2-Multimer must be heavily scrutinized.<br>
+            • <span class="tier-4">Tier 4: Low Physiological Accuracy</span> - Heavily Glycosylated Proteins (High N-Glyc). AF2 is blind to PTMs; backbone conformations in these regions are highly suspect.
+        </div>
+
+        <table>
+            <tr>
+                <th style="width: 8%;">Gene</th>
+                <th style="width: 16%;">AF2 Accuracy Tier</th>
+                <th style="width: 29%;">Biophysical Rationale</th>
+                <th style="width: 8%;">Cys Count</th>
+                <th style="width: 8%;">N-Glyc Count</th>
+                <th style="width: 25%;">UniProt Subunit Data</th>
+            </tr>
+    
+            <tr>
+                <td style="font-weight: bold;">NCR1</td>
+                <td><span class="tier-1">Tier 1: Highest Accuracy</span></td>
+                <td style="font-size: 13px;">Unmodified monomeric globular domain. Ideal candidate for AF2.</td>
+                <td style="text-align: center; font-weight: bold;">2</td>
+                <td style="text-align: center; font-weight: bold;">1</td>
+                <td style="font-size: 12px; color: #555;">Interacts with CD247 and FCER1G...</td>
+            </tr>
+        
+            <tr>
+                <td style="font-weight: bold;">NFAM1</td>
+                <td><span class="tier-2">Tier 2: High Accuracy</span></td>
+                <td style="font-size: 13px;">Disulfide-bonded. AF2 places Cys pairs well, but complex knotting requires validation.</td>
+                <td style="text-align: center; font-weight: bold;">7</td>
+                <td style="text-align: center; font-weight: bold;">1</td>
+                <td style="font-size: 12px; color: #555;">No direct interaction with the B-cell antigen receptor (BCR). Interacts with SYK; probably involved in BCR signaling. Interacts with ZAP70 (By similar...</td>
+            </tr>
+        
+            <tr>
+                <td style="font-weight: bold;">PTH2R</td>
+                <td><span class="tier-2">Tier 2: High Accuracy</span></td>
+                <td style="font-size: 13px;">Disulfide-bonded. AF2 places Cys pairs well, but complex knotting requires validation.</td>
+                <td style="text-align: center; font-weight: bold;">12</td>
+                <td style="text-align: center; font-weight: bold;">3</td>
+                <td style="font-size: 12px; color: #555;">Binds to TIPF39/TIP39...</td>
+            </tr>
+        
+            <tr>
+                <td style="font-weight: bold;">TAS2R1</td>
+                <td><span class="tier-2">Tier 2: High Accuracy</span></td>
+                <td style="font-size: 13px;">Disulfide-bonded. AF2 places Cys pairs well, but complex knotting requires validation.</td>
+                <td style="text-align: center; font-weight: bold;">8</td>
+                <td style="text-align: center; font-weight: bold;">1</td>
+                <td style="font-size: 12px; color: #555;">Unknown...</td>
+            </tr>
+        
+            <tr>
+                <td style="font-weight: bold;">BTNL9</td>
+                <td><span class="tier-2">Tier 2: High Accuracy</span></td>
+                <td style="font-size: 13px;">Disulfide-bonded. AF2 places Cys pairs well, but complex knotting requires validation.</td>
+                <td style="text-align: center; font-weight: bold;">7</td>
+                <td style="text-align: center; font-weight: bold;">2</td>
+                <td style="font-size: 12px; color: #555;">Unknown...</td>
+            </tr>
+        
+            <tr>
+                <td style="font-weight: bold;">GABRA1</td>
+                <td><span class="tier-3">Tier 3: Moderate Accuracy</span></td>
+                <td style="font-size: 13px;">Multimeric complex detected. AF2-Multimer required; interfaces may be inaccurate.</td>
+                <td style="text-align: center; font-weight: bold;">5</td>
+                <td style="text-align: center; font-weight: bold;">3</td>
+                <td style="font-size: 12px; color: #555;">Heteropentamer, formed by a combination of alpha (GABRA1-6), beta (GABRB1-3), gamma (GABRG1-3), delta (GABRD), epsilon (GABRE), rho (GABRR1-3), pi (GA...</td>
+            </tr>
+        
+            <tr>
+                <td style="font-weight: bold;">CLEC7A</td>
+                <td><span class="tier-3">Tier 3: Moderate Accuracy</span></td>
+                <td style="font-size: 13px;">Multimeric complex detected. AF2-Multimer required; interfaces may be inaccurate.</td>
+                <td style="text-align: center; font-weight: bold;">6</td>
+                <td style="text-align: center; font-weight: bold;">1</td>
+                <td style="font-size: 12px; color: #555;">Homodimer. Interacts with SYK; participates in leukocyte activation in presence of fungal pathogens. Interacts with CD37; this interaction controls CL...</td>
+            </tr>
+        
+            <tr>
+                <td style="font-weight: bold;">ZP1</td>
+                <td><span class="tier-3">Tier 3: Moderate Accuracy</span></td>
+                <td style="font-size: 13px;">Multimeric complex detected. AF2-Multimer required; interfaces may be inaccurate.</td>
+                <td style="text-align: center; font-weight: bold;">9</td>
+                <td style="text-align: center; font-weight: bold;">3</td>
+                <td style="font-size: 12px; color: #555;">Polymers of ZP2 and ZP3 organized into long filaments cross-linked by ZP1 homodimers (By similarity). Interacts with ZP3 (PubMed:28886344)...</td>
+            </tr>
+        
+            <tr>
+                <td style="font-weight: bold;">CD27</td>
+                <td><span class="tier-3">Tier 3: Moderate Accuracy</span></td>
+                <td style="font-size: 13px;">Multimeric complex detected. AF2-Multimer required; interfaces may be inaccurate.</td>
+                <td style="text-align: center; font-weight: bold;">11</td>
+                <td style="text-align: center; font-weight: bold;">1</td>
+                <td style="font-size: 12px; color: #555;">Homodimer (PubMed:1655907, PubMed:34419446). Interacts with SIVA1; may play a role in apoptosis through association with SIVA1 (PubMed:9177220). Inter...</td>
+            </tr>
+        
+            <tr>
+                <td style="font-weight: bold;">RET</td>
+                <td><span class="tier-4">Tier 4: Low Physiological Accuracy</span></td>
+                <td style="font-size: 13px;">Heavily Glycosylated (>3 motifs or >1% density). AF2 ignores bulky glycans.</td>
+                <td style="text-align: center; font-weight: bold;">27</td>
+                <td style="text-align: center; font-weight: bold;">11</td>
+                <td style="font-size: 12px; color: #555;">Phosphorylated form interacts with the PBT domain of DOK2, DOK4 and DOK5 (By similarity). The phosphorylated form interacts with PLCG1 and GRB7 (By si...</td>
+            </tr>
+        
+            <tr>
+                <td style="font-weight: bold;">SLC7A1</td>
+                <td><span class="tier-4">Tier 4: Low Physiological Accuracy</span></td>
+                <td style="font-size: 13px;">Heavily Glycosylated (>3 motifs or >1% density). AF2 ignores bulky glycans.</td>
+                <td style="text-align: center; font-weight: bold;">15</td>
+                <td style="text-align: center; font-weight: bold;">5</td>
+                <td style="font-size: 12px; color: #555;">Interacts with TM4SF5; the interaction is negatively regulated by arginine (PubMed:30956113). Forms tissue-specific complexes with ASL, ASS1 and nitri...</td>
+            </tr>
+        
+            <tr>
+                <td style="font-weight: bold;">CD2</td>
+                <td><span class="tier-4">Tier 4: Low Physiological Accuracy</span></td>
+                <td style="font-size: 13px;">Heavily Glycosylated (>3 motifs or >1% density). AF2 ignores bulky glycans.</td>
+                <td style="text-align: center; font-weight: bold;">6</td>
+                <td style="text-align: center; font-weight: bold;">4</td>
+                <td style="font-size: 12px; color: #555;">Interacts with CD48 (By similarity). Interacts with CD58 (LFA-3) (PubMed:10380930). Interacts with CD2AP (By similarity). Interacts with PSTPIP1 (PubM...</td>
+            </tr>
+        
+            <tr>
+                <td style="font-weight: bold;">TARM1</td>
+                <td><span class="tier-4">Tier 4: Low Physiological Accuracy</span></td>
+                <td style="font-size: 13px;">Heavily Glycosylated (>3 motifs or >1% density). AF2 ignores bulky glycans.</td>
+                <td style="text-align: center; font-weight: bold;">5</td>
+                <td style="text-align: center; font-weight: bold;">4</td>
+                <td style="font-size: 12px; color: #555;">Interacts with Fc receptor gamma chain FCER1G...</td>
+            </tr>
+        
+            <tr>
+                <td style="font-weight: bold;">SELE</td>
+                <td><span class="tier-4">Tier 4: Low Physiological Accuracy</span></td>
+                <td style="font-size: 13px;">Heavily Glycosylated (>3 motifs or >1% density). AF2 ignores bulky glycans.</td>
+                <td style="text-align: center; font-weight: bold;">48</td>
+                <td style="text-align: center; font-weight: bold;">11</td>
+                <td style="font-size: 12px; color: #555;">Interacts with SELPLG/PSGL1 and PODXL2 through the sialyl Lewis X epitope. SELPLG sulfation appears not to be required for this interaction...</td>
+            </tr>
+        
+            <tr>
+                <td style="font-weight: bold;">SYPL1</td>
+                <td><span class="tier-4">Tier 4: Low Physiological Accuracy</span></td>
+                <td style="font-size: 13px;">Heavily Glycosylated (>3 motifs or >1% density). AF2 ignores bulky glycans.</td>
+                <td style="text-align: center; font-weight: bold;">6</td>
+                <td style="text-align: center; font-weight: bold;">3</td>
+                <td style="font-size: 12px; color: #555;">Unknown...</td>
+            </tr>
+        
+            <tr>
+                <td style="font-weight: bold;">NALCN</td>
+                <td><span class="tier-4">Tier 4: Low Physiological Accuracy</span></td>
+                <td style="font-size: 13px;">Heavily Glycosylated (>3 motifs or >1% density). AF2 ignores bulky glycans.</td>
+                <td style="text-align: center; font-weight: bold;">39</td>
+                <td style="text-align: center; font-weight: bold;">7</td>
+                <td style="font-size: 12px; color: #555;">Component of the NALCN channelosome complex, composed of NALCN, NALF1, CALM1, UNC79 and UNC80; the auxiliary subunits NALF1, UNC79, and UNC80 are indi...</td>
+            </tr>
+        
+            <tr>
+                <td style="font-weight: bold;">LAMP1</td>
+                <td><span class="tier-4">Tier 4: Low Physiological Accuracy</span></td>
+                <td style="font-size: 13px;">Heavily Glycosylated (>3 motifs or >1% density). AF2 ignores bulky glycans.</td>
+                <td style="text-align: center; font-weight: bold;">9</td>
+                <td style="text-align: center; font-weight: bold;">18</td>
+                <td style="font-size: 12px; color: #555;">Interacts with ABCB9; this interaction strongly stabilizes ABCB9 and protects ABCB9 against lysosomal degradation (PubMed:22641697). Interacts with FU...</td>
+            </tr>
+        
+            <tr>
+                <td style="font-weight: bold;">F2R</td>
+                <td><span class="tier-4">Tier 4: Low Physiological Accuracy</span></td>
+                <td style="font-size: 13px;">Heavily Glycosylated (>3 motifs or >1% density). AF2 ignores bulky glycans.</td>
+                <td style="text-align: center; font-weight: bold;">16</td>
+                <td style="text-align: center; font-weight: bold;">5</td>
+                <td style="font-size: 12px; color: #555;">Unknown...</td>
+            </tr>
+        </table></body></html>
